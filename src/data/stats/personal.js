@@ -1,39 +1,41 @@
-import React, { useState, useEffect } from 'react';
-
-const Age = () => {
-  const [age, setAge] = useState();
-
-  const tick = () => {
-    const divisor = 1000 * 60 * 60 * 24 * 365.2421897; // ms in an average year
-    const birthTime = new Date('1990-02-05T09:24:00');
-    setAge(((Date.now() - birthTime) / divisor).toFixed(11));
-  };
-
-  useEffect(() => {
-    const timer = setInterval(() => tick(), 25);
-    return () => {
-      clearInterval(timer);
-    };
-  }, []);
-  return <>{age}</>;
-};
-
 const data = [
   {
-    key: 'age',
-    label: 'Current age',
-    value: <Age />,
-  },
-  {
-    key: 'countries',
-    label: 'Countries visited',
-    value: 53,
-    link: 'https://www.google.com/maps/d/embed?mid=1iBBTscqateQ93pWFVfHCUZXoDu8&z=2',
-  },
-  {
-    key: 'location',
-    label: 'Current city',
-    value: 'New York, NY',
+    key: 'resume-image',
+    value: (
+      <div style={{ textAlign: 'center', width: '100%', marginTop: '2rem' }}>
+        <img
+          src="/images/resume.jpg"
+          alt="Resume"
+          style={{
+            width: '80%',
+            maxWidth: '700px',
+            height: 'auto',
+            borderRadius: '12px',
+            margin: '0 auto 1rem',
+            display: 'block',
+          }}
+        />
+        <a
+          href="/images/resume.jpg"
+          download="Cedric_Resume.jpg"
+          style={{
+            display: 'inline-block',
+            padding: '0.75rem 1.5rem',
+            fontSize: '1rem',
+            fontWeight: 'bold',
+            color: '#fff',
+            backgroundColor: '#007BFF',
+            borderRadius: '8px',
+            textDecoration: 'none',
+            transition: 'background-color 0.3s ease',
+          }}
+          onMouseOver={(e) => (e.target.style.backgroundColor = '#0056b3')}
+          onMouseOut={(e) => (e.target.style.backgroundColor = '#007BFF')}
+        >
+          Download Resume
+        </a>
+      </div>
+    ),
   },
 ];
 

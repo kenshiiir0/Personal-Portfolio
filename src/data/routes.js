@@ -1,7 +1,7 @@
 const routes = [
   {
     index: true,
-    label: "Michael D'Angelo",
+    label: "Cedric Gencianos",
     path: '/',
   },
   {
@@ -10,15 +10,15 @@ const routes = [
   },
   {
     label: 'Resume',
-    path: '/resume',
+    path: '/stats',
   },
   {
     label: 'Projects',
     path: '/projects',
   },
   {
-    label: 'Stats',
-    path: '/stats',
+    label: 'Skills',
+    path: '/resume',
   },
   {
     label: 'Contact',

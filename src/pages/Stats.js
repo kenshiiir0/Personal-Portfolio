@@ -8,14 +8,14 @@ import Site from '../components/Stats/Site';
 
 const Stats = () => (
   <Main
-    title="Stats"
-    description="Some statistics about Michael D'Angelo and mldangelo.com"
+    title="Skills"
+    description="Skills of Cedric Gencianos as of now"
   >
     <article className="post" id="stats">
       <header>
         <div className="title">
           <h2>
-            <Link to="/stats">Stats</Link>
+            <Link to="/stats">Resume</Link>
           </h2>
         </div>
       </header>
